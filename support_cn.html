@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Private Haven 技术支持</title>
+  <style>
+    :root { --bg:#07111F; --panel:#0B1D33; --border:#254C76; --text:#F4F7FB; --muted:#B7C7DC; --info:#4589FF; }
+    * { box-sizing: border-box; }
+    body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Segoe UI",Arial,sans-serif; background:var(--bg); color:var(--text); line-height:1.75; }
+    main { max-width:920px; margin:0 auto; padding:46px 22px; }
+    article { background:var(--panel); border:1px solid var(--border); border-radius:12px; padding:28px; }
+    h1 { margin:0 0 8px; font-size:32px; }
+    h2 { margin:28px 0 10px; font-size:21px; }
+    p, li { color:var(--muted); }
+    a { color:var(--info); }
+    .back { margin-top:24px; }
+  </style>
+</head>
+<body>
+  <main>
+    <article>
+      <h1>Private Haven 技术支持</h1>
+      <p>Private Haven 是一款本地加密保险库应用，用于在 Mac 上管理私人账号、密码、银行卡、笔记、ID 和其他敏感信息。</p>
+
+      <h2>基本设置</h2>
+      <ol>
+        <li>打开 Private Haven。</li>
+        <li>设置 Master Password，创建本地保险库。</li>
+        <li>使用 Master Password 解锁保险库。</li>
+        <li>新增 Application、Website、Bank Card 或 Private Note 等类型的记录。</li>
+        <li>根据需要使用搜索、类型过滤、编辑、删除、收藏、显示/隐藏和复制功能。</li>
+      </ol>
+
+      <h2>Master Password 和恢复限制</h2>
+      <p>Master Password 用于解锁并解密保险库。它不会以明文保存。</p>
+      <p>如果忘记 Master Password，开发者无法恢复已加密的保险库数据。这是为了保护隐私和安全而设计的限制。</p>
+
+      <h2>Smart Fill</h2>
+      <ul>
+        <li>将账号文本或截图图片复制到 macOS 剪贴板。</li>
+        <li>打开 Add 或 Edit Private Item 弹窗。</li>
+        <li>点击 Smart Fill，识别并预填空字段。</li>
+        <li>保存前请检查自动填入的内容。</li>
+      </ul>
+      <p>Smart Fill 只会在你点击按钮时运行。对于图片，识别会使用本机 macOS Vision OCR。OCR 效果取决于截图清晰度、文字大小、语言和密码是否可见。黑点或圆点遮挡的密码无法被还原。</p>
+
+      <h2>剪贴板安全</h2>
+      <p>当你从 Private Haven 复制敏感值时，如果剪贴板中仍然是该值，应用可能会在短时间后自动清理剪贴板。如果其他应用已经改写剪贴板，Private Haven 不会清除无关内容。</p>
+
+      <h2>iCloud Drive 同步</h2>
+      <p>如果启用 iCloud Drive 同步，请确认所有 Mac 使用同一个 Apple ID，并且 iCloud Drive 可用。Private Haven 会通过你自己的 iCloud Drive 文件夹同步加密保险库文件。</p>
+      <p>如果检测到同步冲突，请保留已确认最新的保险库，并在手动删除任何文件前检查应用创建的本地备份文件。</p>
+
+      <h2>常见问题排查</h2>
+      <ul>
+        <li>如果无法解锁，请确认使用的是正确的 Master Password。</li>
+        <li>如果 Smart Fill 没有识别出字段，请尝试更清晰的截图、可见文字，或直接复制文本而不是图片。</li>
+        <li>如果 iCloud Drive 同步不可用，请在 macOS 系统设置中确认 iCloud Drive 状态，并检查网络是否可用。</li>
+        <li>如果复制内容没有出现在其他应用中，请先在普通文本框中测试，并确认该值是否已经被自动清理。</li>
+      </ul>
+
+      <h2>支持联系</h2>
+      <p>如需帮助，请使用 App Store 页面中提供的支持联系方式，并尽量附上 macOS 版本、Private Haven 版本、条目类型、同步状态和可见错误信息。</p>
+
+      <p class="back"><a href="index.html">返回 Private Haven 隐私与支持主页</a></p>
+    </article>
+  </main>
+</body>
+</html>

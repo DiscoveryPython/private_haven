@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Private Haven Privacy Policy</title>
+  <style>
+    :root { --bg:#07111F; --panel:#0B1D33; --card:#102A46; --border:#254C76; --text:#F4F7FB; --muted:#B7C7DC; --info:#4589FF; }
+    * { box-sizing: border-box; }
+    body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif; background:var(--bg); color:var(--text); line-height:1.65; }
+    main { max-width:920px; margin:0 auto; padding:46px 22px; }
+    article { background:var(--panel); border:1px solid var(--border); border-radius:12px; padding:28px; }
+    h1 { margin:0 0 8px; font-size:32px; }
+    h2 { margin:28px 0 10px; font-size:21px; }
+    p, li { color:var(--muted); }
+    a { color:var(--info); }
+    .meta { color:var(--muted); margin-bottom:22px; }
+    .back { margin-top:24px; }
+  </style>
+</head>
+<body>
+  <main>
+    <article>
+      <h1>Private Haven Privacy Policy</h1>
+      <p class="meta">Last updated: July 6, 2026</p>
+
+      <p>Private Haven is a local encrypted vault for managing application accounts, website accounts, bank cards, private notes, IDs, passwords, and other sensitive personal information on your Mac.</p>
+
+      <h2>1. Local-First Privacy Model</h2>
+      <p>Private Haven is designed as a local-first password and private data manager. The app does not require a developer-operated account, cloud server, analytics service, advertising SDK, or third-party tracking service.</p>
+      <p>Your vault data is stored on your Mac. Private Haven does not upload your private vault contents to the developer or to any third-party server.</p>
+
+      <h2>2. Encrypted Vault Data</h2>
+      <p>Private Haven stores structured vault records in a local SQLite database. Sensitive item details are encrypted before they are saved. The app uses AES-256-GCM encrypted payload storage.</p>
+      <p>Your Master Password is not stored in plain text. It is required to unlock the vault and derive the key needed to decrypt your data. If the Master Password is forgotten, the encrypted vault contents cannot be recovered by the developer.</p>
+
+      <h2>3. Information Stored Locally</h2>
+      <p>Private Haven may store the following information locally on your Mac:</p>
+      <ul>
+        <li>Encrypted vault records such as application accounts, website accounts, bank cards, private notes, IDs, usernames, passwords, and notes</li>
+        <li>Vault metadata needed for password verification and encryption setup</li>
+        <li>Local database and sync state files</li>
+        <li>Local backup files created before certain sync or password-change operations</li>
+        <li>App preferences such as item type, favorites, and display settings</li>
+      </ul>
+      <p>This information is stored in the user's local Application Support area or in the configured iCloud Drive file location when sync is enabled.</p>
+
+      <h2>4. Optional iCloud Drive Sync</h2>
+      <p>Private Haven may offer optional file-level sync through your own iCloud Drive folder for Macs signed in with the same Apple ID. This sync is handled by Apple's iCloud Drive infrastructure and is not a developer-operated server.</p>
+      <p>When iCloud Drive sync is enabled, Private Haven syncs encrypted vault files and related metadata files. Private Haven does not decrypt your vault for upload to a developer service.</p>
+
+      <h2>5. Clipboard and Smart Fill</h2>
+      <p>Private Haven can copy selected sensitive values to the macOS clipboard when you request it. The app may automatically clear the clipboard after a short period if the clipboard still contains the copied value.</p>
+      <p>Smart Fill reads clipboard text or a clipboard image only when you actively click the Smart Fill button. If the clipboard contains an image, Private Haven may use local macOS Vision OCR to recognize text on the device and prefill empty fields. OCR text is used for the current Smart Fill action and is not saved as OCR history or uploaded to any server.</p>
+
+      <h2>6. macOS Permissions</h2>
+      <p>Private Haven may use standard macOS capabilities needed for local app operation, clipboard access initiated by the user, local file storage, and optional iCloud Drive file access. If macOS asks for a permission, you can grant or revoke it in System Settings.</p>
+
+      <h2>7. Logs and Diagnostics</h2>
+      <p>Private Haven does not automatically send logs or diagnostic data to the developer. If you contact support, you may choose to provide screenshots, error messages, or relevant details to help troubleshoot an issue.</p>
+
+      <h2>8. Children’s Privacy</h2>
+      <p>Private Haven is a productivity and privacy utility and is not directed to children. The app does not knowingly collect personal information from children.</p>
+
+      <h2>9. Changes to This Policy</h2>
+      <p>This policy may be updated when Private Haven changes its features or privacy practices. The updated date will be shown at the top of this page.</p>
+
+      <h2>10. Contact and Support</h2>
+      <p>For support, please visit the support page included with this privacy site or use the support contact method provided in the App Store listing.</p>
+
+      <p class="back"><a href="index.html">Back to Private Haven Privacy and Support</a></p>
+    </article>
+  </main>
+</body>
+</html>

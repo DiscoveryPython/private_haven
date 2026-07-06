@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Private Haven Support</title>
+  <style>
+    :root { --bg:#07111F; --panel:#0B1D33; --border:#254C76; --text:#F4F7FB; --muted:#B7C7DC; --info:#4589FF; }
+    * { box-sizing: border-box; }
+    body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif; background:var(--bg); color:var(--text); line-height:1.65; }
+    main { max-width:920px; margin:0 auto; padding:46px 22px; }
+    article { background:var(--panel); border:1px solid var(--border); border-radius:12px; padding:28px; }
+    h1 { margin:0 0 8px; font-size:32px; }
+    h2 { margin:28px 0 10px; font-size:21px; }
+    p, li { color:var(--muted); }
+    a { color:var(--info); }
+    .back { margin-top:24px; }
+  </style>
+</head>
+<body>
+  <main>
+    <article>
+      <h1>Private Haven Support</h1>
+      <p>Private Haven is a local encrypted vault for managing private accounts, passwords, bank cards, notes, IDs, and other sensitive information on your Mac.</p>
+
+      <h2>Basic Setup</h2>
+      <ol>
+        <li>Open Private Haven.</li>
+        <li>Create a local vault by setting a Master Password.</li>
+        <li>Unlock the vault with your Master Password.</li>
+        <li>Add records such as Application, Website, Bank Card, or Private Note items.</li>
+        <li>Use search, type filters, edit, delete, favorite, show/hide, and copy actions as needed.</li>
+      </ol>
+
+      <h2>Master Password and Recovery</h2>
+      <p>Your Master Password is required to unlock and decrypt the vault. It is not stored in plain text.</p>
+      <p>If the Master Password is forgotten, the encrypted vault data cannot be recovered by the developer. This is an intentional privacy and security protection.</p>
+
+      <h2>Smart Fill</h2>
+      <ul>
+        <li>Copy account text or a screenshot image to the macOS clipboard.</li>
+        <li>Open an Add or Edit Private Item dialog.</li>
+        <li>Click Smart Fill to recognize and prefill empty fields.</li>
+        <li>Review the filled values before saving.</li>
+      </ul>
+      <p>Smart Fill works only when you click the button. For images, recognition uses local macOS Vision OCR. OCR quality depends on screenshot clarity, text size, language, and whether passwords are visible. Masked passwords cannot be recovered from dots or bullets.</p>
+
+      <h2>Clipboard Safety</h2>
+      <p>When you copy a sensitive value from Private Haven, the app may clear the clipboard automatically after a short period if the clipboard still contains that same value. If another app changes the clipboard, Private Haven will not remove unrelated clipboard content.</p>
+
+      <h2>iCloud Drive Sync</h2>
+      <p>If iCloud Drive sync is enabled, make sure all Macs are signed in with the same Apple ID and that iCloud Drive is available. Private Haven syncs encrypted vault files through your own iCloud Drive folder.</p>
+      <p>If a sync conflict is detected, keep the newest verified vault and review any local backup files created by the app before deleting anything manually.</p>
+
+      <h2>Troubleshooting</h2>
+      <ul>
+        <li>If the app does not unlock, confirm that the correct Master Password is being used.</li>
+        <li>If Smart Fill finds no fields, try a clearer screenshot, visible text, or clipboard text instead of an image.</li>
+        <li>If iCloud Drive sync is unavailable, confirm iCloud Drive status in macOS System Settings and check network availability.</li>
+        <li>If clipboard copy does not appear in another app, test with a plain text field and confirm that the copied value has not already been auto-cleared.</li>
+      </ul>
+
+      <h2>Support Contact</h2>
+      <p>If you need help, please use the support contact method provided in the App Store listing and include your macOS version, Private Haven version, item type, sync status, and any visible error message.</p>
+
+      <p class="back"><a href="index.html">Back to Private Haven Privacy and Support</a></p>
+    </article>
+  </main>
+</body>
+</html>

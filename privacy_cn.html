@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Private Haven 隐私政策</title>
+  <style>
+    :root { --bg:#07111F; --panel:#0B1D33; --border:#254C76; --text:#F4F7FB; --muted:#B7C7DC; --info:#4589FF; }
+    * { box-sizing: border-box; }
+    body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Segoe UI",Arial,sans-serif; background:var(--bg); color:var(--text); line-height:1.75; }
+    main { max-width:920px; margin:0 auto; padding:46px 22px; }
+    article { background:var(--panel); border:1px solid var(--border); border-radius:12px; padding:28px; }
+    h1 { margin:0 0 8px; font-size:32px; }
+    h2 { margin:28px 0 10px; font-size:21px; }
+    p, li { color:var(--muted); }
+    a { color:var(--info); }
+    .meta { color:var(--muted); margin-bottom:22px; }
+    .back { margin-top:24px; }
+  </style>
+</head>
+<body>
+  <main>
+    <article>
+      <h1>Private Haven 隐私政策</h1>
+      <p class="meta">最后更新：2026 年 7 月 6 日</p>
+
+      <p>Private Haven 是一款本地加密保险库应用，用于在 Mac 上管理应用账号、网站账号、银行卡、私人笔记、ID、密码和其他敏感个人信息。</p>
+
+      <h2>1. 本地优先的隐私模式</h2>
+      <p>Private Haven 采用本地优先的密码和隐私数据管理方式。应用不要求使用开发者运营的账号、云服务器、分析服务、广告 SDK 或第三方追踪服务。</p>
+      <p>你的保险库数据保存在你的 Mac 上。Private Haven 不会把你的私人保险库内容上传给开发者或任何第三方服务器。</p>
+
+      <h2>2. 加密保险库数据</h2>
+      <p>Private Haven 会将结构化保险库记录保存在本地 SQLite 数据库中。敏感条目详情会在保存前加密。应用使用 AES-256-GCM 加密 payload 存储。</p>
+      <p>你的 Master Password 不会以明文保存。解锁保险库和解密数据时需要 Master Password。如果忘记 Master Password，开发者无法恢复已加密的保险库内容。</p>
+
+      <h2>3. 本地保存的信息</h2>
+      <p>Private Haven 可能会在你的 Mac 本地保存以下信息：</p>
+      <ul>
+        <li>应用账号、网站账号、银行卡、私人笔记、ID、用户名、密码、备注等加密保险库记录</li>
+        <li>用于密码验证和加密初始化的保险库元数据</li>
+        <li>本地数据库文件和同步状态文件</li>
+        <li>部分同步或修改主密码操作前创建的本地备份文件</li>
+        <li>条目类型、收藏、显示设置等应用偏好</li>
+      </ul>
+      <p>这些信息保存在用户本机的 Application Support 目录中；如果启用同步，则也可能保存在用户自己的 iCloud Drive 文件位置中。</p>
+
+      <h2>4. 可选 iCloud Drive 同步</h2>
+      <p>Private Haven 可以为使用同一 Apple ID 的多台 Mac 提供可选的 iCloud Drive 文件级同步。该同步由 Apple 的 iCloud Drive 基础设施处理，不是开发者运营的服务器。</p>
+      <p>启用 iCloud Drive 同步时，Private Haven 会同步加密保险库文件和相关元数据文件。Private Haven 不会将解密后的保险库内容上传到开发者服务。</p>
+
+      <h2>5. 剪贴板和 Smart Fill</h2>
+      <p>当你主动请求复制时，Private Haven 可以将选中的敏感值复制到 macOS 剪贴板。如果剪贴板中仍然是该复制值，应用可能会在短时间后自动清理剪贴板。</p>
+      <p>Smart Fill 只会在你主动点击 Smart Fill 按钮时读取剪贴板文本或剪贴板图片。如果剪贴板包含图片，Private Haven 可能会使用本机 macOS Vision OCR 在设备本地识别文字，并预填空字段。OCR 文本仅用于本次 Smart Fill 操作，不保存 OCR 历史，也不会上传到服务器。</p>
+
+      <h2>6. macOS 权限</h2>
+      <p>Private Haven 可能会使用本地应用运行所需的标准 macOS 能力，包括用户主动触发的剪贴板访问、本地文件存储以及可选 iCloud Drive 文件访问。如果 macOS 请求权限，你可以在系统设置中授予或撤销。</p>
+
+      <h2>7. 日志和诊断</h2>
+      <p>Private Haven 不会自动向开发者发送日志或诊断数据。如需联系支持，你可以自行选择提供截图、错误信息或相关细节，以便排查问题。</p>
+
+      <h2>8. 儿童隐私</h2>
+      <p>Private Haven 是一款生产力和隐私工具，并非面向儿童设计。应用不会有意收集儿童个人信息。</p>
+
+      <h2>9. 政策更新</h2>
+      <p>当 Private Haven 的功能或隐私实践发生变化时，本隐私政策可能会更新。更新日期会显示在页面顶部。</p>
+
+      <h2>10. 联系与支持</h2>
+      <p>如需支持，请访问本隐私与支持站点中的支持页面，或使用 App Store 页面提供的支持联系方式。</p>
+
+      <p class="back"><a href="index.html">返回 Private Haven 隐私与支持主页</a></p>
+    </article>
+  </main>
+</body>
+</html>

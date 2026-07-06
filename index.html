@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Private Haven - Privacy and Support</title>
+  <style>
+    :root {
+      --bg: #07111F;
+      --panel: #0B1D33;
+      --card: #102A46;
+      --border: #254C76;
+      --text: #F4F7FB;
+      --muted: #B7C7DC;
+      --info: #4589FF;
+      --accent: #FC3D21;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+      color: var(--text);
+      background: var(--bg);
+      line-height: 1.6;
+    }
+    main {
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 48px 22px;
+    }
+    .hero {
+      border: 1px solid var(--border);
+      background: var(--panel);
+      border-radius: 12px;
+      padding: 28px;
+    }
+    h1 {
+      margin: 0 0 10px;
+      font-size: 34px;
+      letter-spacing: 0;
+    }
+    h2 {
+      margin: 28px 0 12px;
+      font-size: 22px;
+    }
+    p { color: var(--muted); margin: 0 0 14px; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 16px;
+      margin-top: 22px;
+    }
+    a.card {
+      display: block;
+      padding: 18px;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      background: var(--card);
+      color: var(--text);
+      text-decoration: none;
+    }
+    a.card:hover { border-color: var(--info); }
+    .label {
+      color: var(--info);
+      font-size: 13px;
+      margin-bottom: 6px;
+      text-transform: uppercase;
+    }
+    footer {
+      margin-top: 34px;
+      color: var(--muted);
+      font-size: 13px;
+    }
+    @media (max-width: 680px) {
+      .grid { grid-template-columns: 1fr; }
+      h1 { font-size: 28px; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <section class="hero">
+      <h1>Private Haven</h1>
+      <p>Private Haven is a local encrypted vault for managing accounts, passwords, bank cards, private notes, IDs, and other sensitive personal information on your Mac.</p>
+      <p>These pages provide privacy policy and support information for App Store review and users.</p>
+      <div class="grid">
+        <a class="card" href="privacy_en.html">
+          <div class="label">Privacy</div>
+          <strong>Privacy Policy - English</strong>
+          <p>Read how Private Haven handles local encrypted vault data, iCloud Drive sync, clipboard use, and Smart Fill OCR.</p>
+        </a>
+        <a class="card" href="privacy_cn.html">
+          <div class="label">隐私</div>
+          <strong>隐私政策 - 中文</strong>
+          <p>了解 Private Haven 如何处理本地加密数据、iCloud Drive 同步、剪贴板和 Smart Fill OCR。</p>
+        </a>
+        <a class="card" href="support_en.html">
+          <div class="label">Support</div>
+          <strong>Support - English</strong>
+          <p>Setup notes, vault recovery limits, Smart Fill guidance, sync notes, and troubleshooting.</p>
+        </a>
+        <a class="card" href="support_cn.html">
+          <div class="label">支持</div>
+          <strong>技术支持 - 中文</strong>
+          <p>查看初始设置、主密码说明、Smart Fill 使用、同步说明和常见问题排查。</p>
+        </a>
+      </div>
+    </section>
+    <footer>
+      <p>Last updated: July 6, 2026</p>
+    </footer>
+  </main>
+</body>
+</html>
